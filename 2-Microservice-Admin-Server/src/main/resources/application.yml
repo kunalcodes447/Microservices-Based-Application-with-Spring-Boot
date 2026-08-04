@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: 2-Microservice-Admin-Server
+server:
+  port: 8762
+
