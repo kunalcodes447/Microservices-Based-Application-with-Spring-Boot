@@ -13,6 +13,8 @@ Spring Cloud Gateway
 Spring Boot Admin Server
 Zipkin Server
 REST APIs
+
+
 ✨ Features
 Service Registration & Discovery with Eureka
 API Gateway for centralized routing
@@ -21,6 +23,8 @@ Inter-Service Communication
 Spring Boot Admin for monitoring
 Zipkin for distributed request tracing
 Scalable Microservices Architecture
+
+
 📂 Modules
 Eureka Server
 API Gateway
